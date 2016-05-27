@@ -27,7 +27,9 @@ POST /v1/approvals/f03f50c0-f40a-4370-8531-e5d025d22cb2/approve
 ```
 #### Request body
 ```json
-"Approved by RN!"
+{
+  "Reason":"Approved by RN!"
+}
 ```
 #### Response
 ```
@@ -49,7 +51,9 @@ POST /v1/approvals/f03f50c0-f40a-4370-8531-e5d025d22cb2/reject
 ```
 #### Request body
 ```json
-"Cannot approve at this time"
+{
+  "Reason":"Cannot approve at this time"
+}
 ```
 #### Response
 ```
