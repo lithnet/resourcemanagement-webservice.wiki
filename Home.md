@@ -1,3 +1,3 @@
 # Documentation
-[[Installing the web service]]
-[[API reference]]
+* [[Installing the web service]]
+* [[API reference]]
