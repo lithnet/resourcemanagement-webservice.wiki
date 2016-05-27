@@ -1,4 +1,3 @@
-# Create a resource
 Used to create a resource in the FIM Service
 ## Request
 
