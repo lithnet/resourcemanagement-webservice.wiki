@@ -17,7 +17,7 @@ This request type does not require a request body
 #### Response Codes
 See the topic on [[error handling]] for the response codes that this API call can return.
 #### Response Body
-This method does not return a response body for a successful operation. See the topic on [error handling] for details on the response body returned for some exception types
+This method does not return a response body for a successful operation. See the topic on [[error handling]] for details on the response body returned for some exception types
 ## Examples
 #### Request
 ```
