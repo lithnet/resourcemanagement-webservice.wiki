@@ -21,7 +21,7 @@ As this is a WCF web service, alternate configurations are possible, but outside
 1. Obtain the current installation package from [the releases page](https://github.com/lithnet/resourcemanagement-webservice/releases)
 2. Unzip the package to C:\inetpub\rmws, or another directory where you want to host the web service
 3. Create a new IIS web site pointing to the folder created in the step above. Configure the appropriate hostname, port, and certificate, and ensure the application pool account is set to ASP .NET v4.0 Classic
-[[images/CreateWebSite.png]]
+ [[images/CreateWebSite.png]]
 4. From the SSL settings option, configure the web site to require SSL
 [[images/RequireSSL.png]]
 5. Using the authentication feature, enable basic authentication and ASP.NET impersonation, and disable other authentication types
