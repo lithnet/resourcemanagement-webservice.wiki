@@ -76,7 +76,7 @@ HTTP/1.1 200 OK
   ]
 ```
 
-### Get the localized value of all resources
+### Get the localized representation of all resources
 This example gets all resources of the ObjectTypeDescription type in Italian
 #### Request
 ```
