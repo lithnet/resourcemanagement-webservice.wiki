@@ -5,9 +5,13 @@ Used to perform a search against the FIM service for various resources
 | --- | --- |
 | GET | v1/resources |
 | GET | /v1/resources/?objectType={objectType} |
+| GET | /v1/resources/?objectType={objectType}&locale={locale} |
 | GET | /v1/resources/?objectType={objectType}&attributes={attributes} |
+| GET | /v1/resources/?objectType={objectType}&attributes={attributes}&locale={locale} |
 | GET | /v1/resources/?filter={filter} |
+| GET | /v1/resources/?filter={filter}&locale={locale} |
 | GET | /v1/resources/?filter={filter}&attributes={attributes} |
+| GET | /v1/resources/?filter={filter}&attributes={attributes}&locale={locale} |
 
 #### URL Parameters
 This method does not have any URL parameters
@@ -18,6 +22,7 @@ This method does not have any URL parameters
 | {objectType} | Returns all objects of the specified type |
 | {filter} | A URL-encoded Xpath filter with which to query the FIM service database |
 | {attributes} | A comma-separated list of attribute names to return on the matching objects | 
+| {locale} | Specifies the language code of the culture to localize the representation of the resource in. This requires the appropriate language packs to be installed on the FIM/MIM Service. e.g en-US, de-de, ja-jp, es-es, it-it. |
 #### Request Body
 This request type does not require a request body
 ## Response
@@ -69,6 +74,43 @@ HTTP/1.1 200 OK
         "EmailTemplateType": "Notification"
         }
   ]
+```
+
+### Get the localized value of all resources
+This example gets all resources of the ObjectTypeDescription type in Italian
+#### Request
+```
+GET v1/resources/?objectType=ObjectTypeDescription&locale=it-IT
+```
+#### Response
+```
+HTTP/1.1 200 OK
+```
+```json
+[{
+	"ObjectType": "ObjectTypeDescription",
+	"ObjectID": "e1a42ced-6968-457c-b5c8-3f9a573295a6",
+	"CreatedTime": "2015-05-26T19:22:43.483",
+	"Description": "Risorsa che stabilisce l'aspetto di un'attività nel portale di FIM.",
+	"DisplayName": "Configurazione informazioni sulle attività",
+	"Name": "ActivityInformationConfiguration",
+	"UsageKeyword": "Microsoft.ResourceManagement.WebServices"
+}, {
+	"ObjectType": "ObjectTypeDescription",
+	"ObjectID": "c51c9ef3-2de0-4d4e-b30b-c1a18e79c56e",
+	"CreatedTime": "2015-05-26T19:22:43.483",
+	"DisplayName": "Approvazione",
+	"Name": "Approval",
+	"UsageKeyword": "Microsoft.ResourceManagement.WebServices"
+}, {
+	"ObjectType": "ObjectTypeDescription",
+	"ObjectID": "81d41a1e-567c-4146-bf17-2a83a97f2972",
+	"CreatedTime": "2015-05-26T19:22:43.483",
+	"Description": "Risposta a un'approvazione.",
+	"DisplayName": "Risposta di approvazione",
+	"Name": "ApprovalResponse",
+	"UsageKeyword": "Microsoft.ResourceManagement.WebServices"
+}]
 ```
 ### Get selected attributes of all resources
 This example gets all resources of the EmailTemplate type, returning only the DisplayName attribute
