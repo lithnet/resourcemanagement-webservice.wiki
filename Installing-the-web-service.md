@@ -29,7 +29,7 @@ As this is a WCF web service, alternate configurations are possible, but outside
 6. Create a new security group in active directory.  This group will be used to allow users to access the web service
 7. Create a new Authorization Rule to allow only those users to access the API, and remove the default “All Users” rules
 [[images/Authorization.png]]
-8. On the web server itself, configure the ISAPI and CGI Restrictions feature to allow ASP.NET v4.0
+8. Navigate back to the top-level web server node, and configure the ISAPI and CGI Restrictions feature to allow ASP.NET v4.0
 [[images/ISAPIRestrictions.png]]
 9. Update the assembly redirection information in the web.config file for the version of Microsoft.ResourceManagement dll you have installed on the server. 
 
