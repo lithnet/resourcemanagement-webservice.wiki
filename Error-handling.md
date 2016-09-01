@@ -3,6 +3,7 @@ The API returns the following response codes. Note that IIS or the WCF stack may
 | Code | Description |
 | --- | --- |
 | 200 | The operation completed successfully |
+| 202 | The operation completed, but is pending authorization |
 | 400 | The request was malformed or incomplete |
 | 403 | The user was not authorized to perform the operation |
 | 404 | The specified resource could not be found |
