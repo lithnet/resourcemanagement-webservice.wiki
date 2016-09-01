@@ -23,7 +23,7 @@ Used to update a resource in the FIM Service using its object ID
 A JSON-formatted  list of attribute-value pairs to update
 ## Response
 #### Response Codes
-See the topic on [error handling] for the response codes that this API call can return.
+See the topic on [[error handling]] for the response codes that this API call can return.
 #### Response Body
 This method does not return a response body for a successful operation. See the topic on [error handling] for details on the response body returned for some exception types
 ## Examples
