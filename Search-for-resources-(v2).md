@@ -8,10 +8,12 @@ Used to perform a search against the FIM service for various resources
 | GET | /v2/resources/?objectType={objectType}&locale={locale} |
 | GET | /v2/resources/?objectType={objectType}&attributes={attributes} |
 | GET | /v2/resources/?objectType={objectType}&attributes={attributes}&locale={locale} |
+| GET | /v2/resources/?filter={objectType}&pageSize={pageSize} |
 | GET | /v2/resources/?filter={filter} |
 | GET | /v2/resources/?filter={filter}&locale={locale} |
 | GET | /v2/resources/?filter={filter}&attributes={attributes} |
 | GET | /v2/resources/?filter={filter}&attributes={attributes}&locale={locale} |
+| GET | /v2/resources/?filter={filter}&pageSize={pageSize} |
 
 #### URL Parameters
 This method does not have any URL parameters
@@ -24,6 +26,7 @@ This method does not have any URL parameters
 | {filter} | A URL-encoded Xpath filter with which to query the FIM service database |
 | {attributes} | A comma-separated list of attribute names to return on the matching objects | 
 | {locale} | Specifies the language code of the culture to localize the representation of the resource in. This requires the appropriate language packs to be installed on the FIM/MIM Service. e.g en-US, de-de, ja-jp, es-es, it-it. |
+| {pageSize} | Optional. Specifies the number of results to return per page. The default is 100 |
 #### Request Body
 This request type does not require a request body
 ## Response
