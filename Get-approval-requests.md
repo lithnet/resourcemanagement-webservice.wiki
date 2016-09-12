@@ -1,17 +1,17 @@
-# Get approval requests
 Gets the approval requests for the authenticated user
 ## Request
 
 | Method | URL |
 | --- | --- |
-| GET | /v1/approvals/ |
-| GET | /v1/approvals/{status} |
+| GET | /{version}/approvals/ |
+| GET | /{version}/approvals/{status} |
 
 #### URL Parameters
 
 | Parameter name | Description |
 | --- | --- |
 | {status} | Retrieves approves with the specified status. Valid values are ```Pending```, ```Approved```, ```Rejected``` or ```Expired```  |
+| {version} | The version of the [[API|api versioning]] call to use. Supported values are `v1` and `v2` |
 
 #### Request Body
 This request type does not require a request body
@@ -24,7 +24,7 @@ This method will return a JSON-formatted response containing the attributes and 
 Get all the pending requests for the current user
 #### Request
 ```
-GET /v1/approvals/Pending
+GET /v2/approvals/Pending
 ```
 #### Response
 ```
