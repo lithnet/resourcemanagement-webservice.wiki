@@ -4,10 +4,10 @@ Used to get a resource from the FIM Service using its object ID or an anchor att
 
 | Method | URL |
 | --- | --- |
-| GET | /v1/resources/{id} |
-| GET | /v1/resources/{id}?locale={locale} |
-| GET | /v1/resources/{objectType}/{anchorAttributeName}/{anchorAttributeValue} |
-| GET | /v1/resources/{objectType}/{anchorAttributeName}/{anchorAttributeValue}?locale={locale} |
+| GET | /{version}/resources/{id} |
+| GET | /{version}/resources/{id}?locale={locale} |
+| GET | /{version}/resources/{objectType}/{anchorAttributeName}/{anchorAttributeValue} |
+| GET | /{version}/resources/{objectType}/{anchorAttributeName}/{anchorAttributeValue}?locale={locale} |
 
 #### URL Parameters
 
@@ -18,6 +18,7 @@ Used to get a resource from the FIM Service using its object ID or an anchor att
 | {objectType} | The type of object to query |
 | {anchorAttributeName} | The name of the attribute that can be used to find this resource by its unique anchor value |
 | {anchorAttributeValue} | The value of the anchor attribute that uniquely identifies this resource |
+| {version} | The version of the [[API|api versioning]] call to use. Supported values are `v1` and `v2` |
 #### Request Body
 This request type does not require a request body
 ## Response
@@ -29,7 +30,7 @@ This method will return a JSON-formatted response containing the attributes and 
 ### Get a resource by its ID
 #### Request
 ```
-GET /v1/resources/f03f50c0-f40a-4370-8531-e5d025d22cb2
+GET /v2/resources/f03f50c0-f40a-4370-8531-e5d025d22cb2
 ```
 #### Response
 ```
@@ -61,7 +62,7 @@ HTTP/1.1 200 OK
 ### Get the localized representation of a resource
 #### Request
 ```
-GET /v1/resources//50193587-8093-4e93-9162-dcdc11a80641/?locale=it-IT
+GET /v2/resources//50193587-8093-4e93-9162-dcdc11a80641/?locale=it-IT
 ```
 #### Response
 ```
