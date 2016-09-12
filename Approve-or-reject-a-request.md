@@ -1,10 +1,10 @@
-Approve or reject a request
+Approve or reject a request.
 
 ## Request
 
 | Method | URL |
 | --- | --- |
-| POST | /v1/approvals/{id}/{decision} |
+| POST | /{version}/approvals/{id}/{decision} |
 
 #### URL Parameters
 
@@ -12,6 +12,7 @@ Approve or reject a request
 | --- | --- |
 | {id} | The ID of the approval request. Use the [[Get approval requests]] method to get the approval IDs|
 | {decision} | The approval decision. Valid values are ```approve``` or ```reject``` |
+| {version} | The version of the [[API|api versioning]] call to use. Supported values are `v1` and `v2` |
 #### Request Body
 Optionally, a JSON formatted string can be provided in the request body with an approval or rejection reason
 ## Response
@@ -23,7 +24,7 @@ This method does not return a response body for a successful operation. See the 
 ### Approve a request with a reason
 #### Request
 ```
-POST /v1/approvals/f03f50c0-f40a-4370-8531-e5d025d22cb2/approve
+POST /v2/approvals/f03f50c0-f40a-4370-8531-e5d025d22cb2/approve
 ```
 #### Request body
 ```json
@@ -38,7 +39,7 @@ HTTP/1.1 200 OK
 ### Approve a request without a reason
 #### Request
 ```
-POST /v1/approvals/f03f50c0-f40a-4370-8531-e5d025d22cb2/approve
+POST /v2/approvals/f03f50c0-f40a-4370-8531-e5d025d22cb2/approve
 ```
 #### Response
 ```
@@ -47,7 +48,7 @@ HTTP/1.1 200 OK
 ### Reject a request with a reason
 #### Request
 ```
-POST /v1/approvals/f03f50c0-f40a-4370-8531-e5d025d22cb2/reject
+POST /v2/approvals/f03f50c0-f40a-4370-8531-e5d025d22cb2/reject
 ```
 #### Request body
 ```json
