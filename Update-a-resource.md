@@ -4,14 +4,15 @@ Used to update a resource in the FIM Service using its object ID
 
 | Method | URL |
 | --- | --- |
-| PUT | /v1/resources/{id} |
-| PUT | /v1/resources/{id}/?locale={locale} |
+| PUT | /{version}/resources/{id} |
+| PUT | /{version}/resources/{id}/?locale={locale} |
 
 #### URL Parameters
 
 | Parameter name | Description |
 | --- | --- |
 | {id} | The object ID of the resource to update |
+| {version} | The version of the [[API|api versioning]] call to use. Supported values are `v1` and `v2` |
 
 #### Query Parameters
 
@@ -30,7 +31,7 @@ This method does not return a response body for a successful operation. See the 
 ### Update an attribute on a resource
 #### Request
 ```
-UPDATE  /v1/resources/f03f50c0-f40a-4370-8531-e5d025d22cb2
+UPDATE  /v2/resources/f03f50c0-f40a-4370-8531-e5d025d22cb2
 ```
 ```json
 {
@@ -44,7 +45,7 @@ HTTP/1.1 200 OK
 ### Update a localized value of a resource
 #### Request
 ```
-UPDATE  /v1/resources/f03f50c0-f40a-4370-8531-e5d025d22cb2/?locale=it-IT
+UPDATE  /v2/resources/f03f50c0-f40a-4370-8531-e5d025d22cb2/?locale=it-IT
 ```
 ```json
 {
