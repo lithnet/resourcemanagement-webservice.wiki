@@ -3,7 +3,7 @@ Used to perform a search against the FIM service for various resources
 
 | Method | URL |
 | --- | --- |
-| GET | v1/resources |
+| GET | /v1/resources |
 | GET | /v1/resources/?objectType={objectType} |
 | GET | /v1/resources/?objectType={objectType}&locale={locale} |
 | GET | /v1/resources/?objectType={objectType}&attributes={attributes} |
@@ -27,7 +27,7 @@ This method does not have any URL parameters
 This request type does not require a request body
 ## Response
 #### Response Codes
-See the topic on [error handling] for the response codes that this API call can return.
+See the topic on [[error handling]] for the response codes that this API call can return.
 #### Response Body
 This method will return an array of JSON-formatted resources and their attribute/value pairs
 ## Examples
@@ -80,7 +80,7 @@ HTTP/1.1 200 OK
 This example gets all resources of the ObjectTypeDescription type in Italian
 #### Request
 ```
-GET v1/resources/?objectType=ObjectTypeDescription&locale=it-IT
+GET /v1/resources/?objectType=ObjectTypeDescription&locale=it-IT
 ```
 #### Response
 ```
