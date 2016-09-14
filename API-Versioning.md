@@ -1,4 +1,4 @@
-The web service current supports two API versions. 
+The web service currently supports two API versions. 
 The original `v1`, and a newer `v2` API.
 
 The `v2` API aligns the API to a set of REST API [guidelines](https://github.com/Microsoft/api-guidelines/blob/master/Guidelines.md) published by Microsoft. 
