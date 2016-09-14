@@ -4,15 +4,18 @@ Used to update a resource in the FIM Service using its object ID
 
 | Method | URL |
 | --- | --- |
-| PUT | /{version}/resources/{id} |
-| PUT | /{version}/resources/{id}/?locale={locale} |
+| PUT | /v1/resources/{id} |
+| PUT | /v1/resources/{id}/?locale={locale} |
+| PATCH | /v2/resources/{id}/?locale={locale} |
+| PATCH | /v2/resources/{id}/?locale={locale} |
+
+Note: The v2 API uses PATCH as the method for updating a resource, while v1 uses PUT
 
 #### URL Parameters
 
 | Parameter name | Description |
 | --- | --- |
 | {id} | The object ID of the resource to update |
-| {version} | The version of the [[API|api versioning]] call to use. Supported values are `v1` and `v2` |
 
 #### Query Parameters
 
