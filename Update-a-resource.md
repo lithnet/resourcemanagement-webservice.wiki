@@ -34,7 +34,7 @@ This method does not return a response body for a successful operation. See the 
 ### Update an attribute on a resource
 #### Request
 ```
-UPDATE  /v2/resources/f03f50c0-f40a-4370-8531-e5d025d22cb2
+PATCH  /v2/resources/f03f50c0-f40a-4370-8531-e5d025d22cb2
 ```
 ```json
 {
@@ -48,7 +48,7 @@ HTTP/1.1 200 OK
 ### Update a localized value of a resource
 #### Request
 ```
-UPDATE  /v2/resources/f03f50c0-f40a-4370-8531-e5d025d22cb2/?locale=it-IT
+PATCH  /v2/resources/f03f50c0-f40a-4370-8531-e5d025d22cb2/?locale=it-IT
 ```
 ```json
 {
