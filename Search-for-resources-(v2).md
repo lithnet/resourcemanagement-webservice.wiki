@@ -1,4 +1,6 @@
 Used to perform a search against the FIM service for various resources
+
+New implementations should use the [[v2 API call|search for resources (v2)]]
 ## Request
 
 | Method | URL |
