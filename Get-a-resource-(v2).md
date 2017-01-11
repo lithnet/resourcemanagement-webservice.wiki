@@ -94,44 +94,59 @@ HTTP/1.1 200 OK
 ```javascript
 {
 	"ObjectType": {
-		"PermissionHint": ["Add", "Create", "Modify", "Read", "Remove"],
+		"PermissionHint": ["Read"],
 		"Values": "Person"
 	},
 	"ObjectID": {
-		"PermissionHint": ["Add", "Create", "Modify", "Read", "Remove"],
-		"Values": "7fb2b853-24f0-4498-9534-4e10589723c4"
+		"PermissionHint": ["Read"],
+		"Values": "64c7f3cb-ea3f-4f1d-fad7-b5cffae2bb85"
 	},
 	"ObjectSID": {
-		"PermissionHint": ["Add", "Create", "Modify", "Read", "Remove"],
-		"Values": "AQUAAAAAAAUVABBAFYLkaG79nJrWb08iLRwCBA=="
+		"PermissionHint": ["Read"],
+		"Values": "AQUAAAAAAABVAAAAE9+FOL6SzzuOsEdob0AABA=="
 	},
-	"CreatedTime": {
-		"PermissionHint": ["Add", "Create", "Modify", "Read", "Remove"],
-		"Values": "2015-05-26T19:22:43.483"
+	"AuthNLockoutRegistrationID": {
+		"PermissionHint": ["Add", "Read", "Remove"],
+		"Values": ["5a4521b5-9904-460c-b241-8bd44262ff8b", "41784904-1ba7-4562-8655-5762a9b3a5b7"]
 	},
-	"Creator": {
-		"PermissionHint": ["Add", "Create", "Modify", "Read", "Remove"],
-		"Values": "7fb2b853-24f0-4498-9534-4e10589723c4"
+	"AuthNWFRegistered": {
+		"PermissionHint": ["Add", "Read"],
+		"Values": "d71a683a-0622-4e1d-931a-1ee170b89645"
 	},
 	"DomainConfiguration": {
-		"PermissionHint": ["Add", "Create", "Modify", "Read", "Remove"],
+		"PermissionHint": ["Read"],
 		"Values": "1aff46f4-5511-452d-bcbd-7f7b34b0fe14"
 	},
 	"AccountName": {
-		"PermissionHint": ["Add", "Create", "Modify", "Read", "Remove"],
-		"Values": "idm-us-fim-admin"
+		"PermissionHint": ["Read"],
+		"Values": "ryan"
 	},
 	"DisplayName": {
-		"PermissionHint": ["Add", "Create", "Modify", "Read", "Remove"],
-		"Values": "idm-us-fim-admin"
+		"PermissionHint": ["Read"],
+		"Values": "Ryan Newington"
 	},
 	"Domain": {
-		"PermissionHint": ["Add", "Create", "Modify", "Read", "Remove"],
+		"PermissionHint": ["Read"],
 		"Values": "FIM-DEV1"
 	},
-	"MailNickname": {
-		"PermissionHint": ["Add", "Create", "Modify", "Read", "Remove"],
-		"Values": "idm-us-fim-admin"
-	}
+	"FirstName": {
+		"PermissionHint": ["Read"],
+		"Values": "Ryan"
+	},
+	"LastName": {
+		"PermissionHint": ["Read"],
+		"Values": "Newington"
+	},
+	"MVObjectID": {
+		"PermissionHint": ["Read"],
+		"Values": "{33F7E22C-05ED-E511-9C2F-ECF4BBE77108}"
+	},
+	"personalTitle": {
+		"PermissionHint": ["Read"],
+		"Values": "Mr"
+	},
+	"organizationalRelationships": {
+		"PermissionHint": ["Read"],
+		"Values": ["OR0001", "OR0003", "OR0014", "OR0017", "OR0041", "OR0044"]
 }
 ```
