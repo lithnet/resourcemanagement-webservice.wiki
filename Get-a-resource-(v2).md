@@ -82,3 +82,56 @@ HTTP/1.1 200 OK
 	"UsageKeyword": "Microsoft.ResourceManagement.WebServices"
 }
 ```
+### Get a resource as well as the permission hints for each attribute
+#### Request
+```
+GET /v2/resources/50193587-8093-4e93-9162-dcdc11a80641/?includePermissionHints=true
+```
+#### Response
+```
+HTTP/1.1 200 OK
+```
+```javascript
+{
+	"ObjectType": {
+		"permissionhint": ["Add", "Create", "Modify", "Read", "Remove"],
+		"values": "Person"
+	},
+	"ObjectID": {
+		"permissionhint": ["Add", "Create", "Modify", "Read", "Remove"],
+		"values": "7fb2b853-24f0-4498-9534-4e10589723c4"
+	},
+	"ObjectSID": {
+		"permissionhint": ["Add", "Create", "Modify", "Read", "Remove"],
+		"values": "AQUAAAAAAAUVABBAFYLkaG79nJrWb08iLRwCBA=="
+	},
+	"CreatedTime": {
+		"permissionhint": ["Add", "Create", "Modify", "Read", "Remove"],
+		"values": "2015-05-26T19:22:43.483"
+	},
+	"Creator": {
+		"permissionhint": ["Add", "Create", "Modify", "Read", "Remove"],
+		"values": "7fb2b853-24f0-4498-9534-4e10589723c4"
+	},
+	"DomainConfiguration": {
+		"permissionhint": ["Add", "Create", "Modify", "Read", "Remove"],
+		"values": "1aff46f4-5511-452d-bcbd-7f7b34b0fe14"
+	},
+	"AccountName": {
+		"permissionhint": ["Add", "Create", "Modify", "Read", "Remove"],
+		"values": "idm-us-fim-admin"
+	},
+	"DisplayName": {
+		"permissionhint": ["Add", "Create", "Modify", "Read", "Remove"],
+		"values": "idm-us-fim-admin"
+	},
+	"Domain": {
+		"permissionhint": ["Add", "Create", "Modify", "Read", "Remove"],
+		"values": "FIM-DEV1"
+	},
+	"MailNickname": {
+		"permissionhint": ["Add", "Create", "Modify", "Read", "Remove"],
+		"values": "idm-us-fim-admin"
+	}
+}
+```
