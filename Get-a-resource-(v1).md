@@ -1,5 +1,7 @@
 # Get a resource
 Used to get a resource from the FIM Service using its object ID or an anchor attribute/value pair
+
+New implementations should use the [[v2 API call|get a resource (v2)]]
 ## Request
 
 | Method | URL |
@@ -18,7 +20,6 @@ Used to get a resource from the FIM Service using its object ID or an anchor att
 | {objectType} | The type of object to query |
 | {anchorAttributeName} | The name of the attribute that can be used to find this resource by its unique anchor value |
 | {anchorAttributeValue} | The value of the anchor attribute that uniquely identifies this resource |
-| {version} | The version of the [[API|api versioning]] call to use. Supported values are `v1` and `v2` |
 #### Request Body
 This request type does not require a request body
 ## Response
@@ -30,7 +31,7 @@ This method will return a JSON-formatted response containing the attributes and 
 ### Get a resource by its ID
 #### Request
 ```
-GET /v1/resources/f03f50c0-f40a-4370-8531-e5d025d22cb2
+GET /v1/resources/f03f50c0-f40a-4370-8531-e5d025d22cb2/
 ```
 #### Response
 ```
@@ -46,6 +47,8 @@ HTTP/1.1 200 OK
     "DomainConfiguration": "1aff46f4-5511-452d-bcbd-7f7b34b0fe14",
     "Manager": "64f62191-b255-443b-bbe4-491a66300725",
     "AccountName": "testuser",
+    "AccountDisabled": "True",
+    "UnixUid": "554422",
     "DisplayName": "Test User",
     "Domain": "FIM-DEV1",
     "Email": "test.user@lithnet.local",
