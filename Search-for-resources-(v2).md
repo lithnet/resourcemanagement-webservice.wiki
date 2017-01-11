@@ -183,8 +183,8 @@ HTTP/1.1 200 OK
 		{
 			"ObjectType": "ManagementPolicyRule",
 			"ObjectID": "cbc83733-5370-4b9f-a34a-53b361d4a6ae",
-			"Disabled": "False",
-			"GrantRight": "True",
+			"Disabled": false,
+			"GrantRight": true,
 			"CreatedTime": "2015-07-07T01:53:37.570",
 			"Creator": "7fb2b853-24f0-4498-9534-4e10589723c4",
 			"PrincipalSet": "10000005-1111-45b5-ad13-2764d866c000",
@@ -205,8 +205,8 @@ HTTP/1.1 200 OK
 		{
 			"ObjectType": "ManagementPolicyRule",
 			"ObjectID": "8483af32-a131-4b04-9947-c7e74e74d158",
-			"Disabled": "False",
-			"GrantRight": "True",
+			"Disabled": false,
+			"GrantRight": true,
 			"CreatedTime": "2015-09-17T04:00:12.593",
 			"PrincipalSet": "8887df8e-6e84-49f2-a794-f9e9802077e0",
 			"ResourceCurrentSet": "aae6e21f-b1a1-4278-8e8a-0439b4e12241",
@@ -224,8 +224,8 @@ HTTP/1.1 200 OK
 		{
 			"ObjectType": "ManagementPolicyRule",
 			"ObjectID": "834fb270-5642-4da2-a374-c559feba8909",
-			"Disabled": "False",
-			"GrantRight": "True",
+			"Disabled": false,
+			"GrantRight": true,
 			"CreatedTime": "2015-07-22T01:39:14.813",
 			"PrincipalSet": "10000005-1111-45b5-ad13-2764d866c000",
 			"ResourceCurrentSet": "5421d628-1429-44ad-84a4-a511ca0bc0d5",
