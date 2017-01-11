@@ -1,4 +1,3 @@
-# Get a resource
 Used to get a resource from the FIM Service using its object ID or an anchor attribute/value pair
 ## Request
 
