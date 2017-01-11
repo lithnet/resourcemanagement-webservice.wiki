@@ -62,7 +62,7 @@ HTTP/1.1 200 OK
 ### Get the localized representation of a resource
 #### Request
 ```
-GET /v2/resources//50193587-8093-4e93-9162-dcdc11a80641/?locale=it-IT
+GET /v2/resources/50193587-8093-4e93-9162-dcdc11a80641/?locale=it-IT
 ```
 #### Response
 ```
