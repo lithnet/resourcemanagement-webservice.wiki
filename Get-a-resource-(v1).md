@@ -4,10 +4,10 @@ Used to get a resource from the FIM Service using its object ID or an anchor att
 
 | Method | URL |
 | --- | --- |
-| GET | /{version}/resources/{id} |
-| GET | /{version}/resources/{id}?locale={locale} |
-| GET | /{version}/resources/{objectType}/{anchorAttributeName}/{anchorAttributeValue} |
-| GET | /{version}/resources/{objectType}/{anchorAttributeName}/{anchorAttributeValue}?locale={locale} |
+| GET | /v1/resources/{id} |
+| GET | /v1/resources/{id}?locale={locale} |
+| GET | /v1/resources/{objectType}/{anchorAttributeName}/{anchorAttributeValue} |
+| GET | /v1/resources/{objectType}/{anchorAttributeName}/{anchorAttributeValue}?locale={locale} |
 
 #### URL Parameters
 
@@ -25,12 +25,12 @@ This request type does not require a request body
 #### Response Codes
 See the topic on [[error handling]] for the response codes that this API call can return.
 #### Response Body
-This method will return a JSON-formatted response containing the attributes and value pairs of this resource
+This method will return a JSON-formatted response containing the attributes and value pairs of this resource. Note that all attribute values are returned as JSON strings
 ## Examples
 ### Get a resource by its ID
 #### Request
 ```
-GET /v2/resources/f03f50c0-f40a-4370-8531-e5d025d22cb2
+GET /v1/resources/f03f50c0-f40a-4370-8531-e5d025d22cb2
 ```
 #### Response
 ```
@@ -62,7 +62,7 @@ HTTP/1.1 200 OK
 ### Get the localized representation of a resource
 #### Request
 ```
-GET /v2/resources/50193587-8093-4e93-9162-dcdc11a80641/?locale=it-IT
+GET /v1/resources/50193587-8093-4e93-9162-dcdc11a80641/?locale=it-IT
 ```
 #### Response
 ```
