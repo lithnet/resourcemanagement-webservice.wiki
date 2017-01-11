@@ -1,4 +1,6 @@
 Used to create a resource in the FIM Service
+
+New implementations should use the [[v2 API call|create a resource (v2)]]
 ## Request
 
 | Method | URL |
