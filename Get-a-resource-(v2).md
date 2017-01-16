@@ -20,6 +20,7 @@ Used to get a resource from the FIM Service using its object ID or an anchor att
 | {anchorAttributeName} | The name of the attribute that can be used to find this resource by its unique anchor value |
 | {anchorAttributeValue} | The value of the anchor attribute that uniquely identifies this resource |
 | {includePermissionHints} | A Boolean value indicating if permission hints should be returned with the resource |
+
 #### Request Body
 This request type does not require a request body
 ## Response
