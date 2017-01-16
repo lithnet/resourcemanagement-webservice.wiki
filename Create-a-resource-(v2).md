@@ -7,6 +7,15 @@ Used to create a resource in the FIM Service
 | POST | /v2/resources/?return=minimal |
 #### Request Body
 This request type requires a JSON-formatted list of attribute/value pairs to save with the resource. An ObjectType attribute is required in the body.
+
+#### Query Parameters
+
+| Parameter name | Description |
+| --- | --- |
+| {return} | Setting `return=minimal` will prevent the API from returning the newly created resource in the response body. This can also be set by the `Perfer` request header below. |
+
+This API call also supports the advanced [[resource rendering options]] 
+
 #### Request Headers
 By default, the API will return the full representation of the newly created object in the response body. The `Prefer` header can be set with a value of `return=minimal` to prevent the API from returning the newly created resource in the response body. This can save bandwidth when the details of the newly created object are not required. 
 This can also be set by a query parameter as shown above
