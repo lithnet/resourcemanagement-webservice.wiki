@@ -1,6 +1,10 @@
-The v2 API provides several different options for controlling how resources are represented via the API.
+The v2 API provides several different options for controlling how resources are represented via the API. These optional parameters can be used in conjunction with the following API calls
+* [[Create a resource (v2)]]
+* [[Get a resource (v2)]]
+* [[Search for resources (v2)]]
 
-## Request
+## Requests
+Augment the existing request and parameters with the additional parameters required
 
 | Method | URL |
 | --- | --- |
@@ -9,8 +13,6 @@ The v2 API provides several different options for controlling how resources are 
 | GET | /v2/resources/?objectType={objectType}&attributes={attributes}&{valueFormat}&{includeNullAttributes}&{resourceFormat}&{arrayHandling} |
 
 #### URL Parameters
-
-The following optional parameters modify the formatting of the resources returned from the API
 
 | Parameter name | Allowed Values | Description |
 | --- | --- | --- |
