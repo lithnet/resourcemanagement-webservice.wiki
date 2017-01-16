@@ -28,6 +28,8 @@ This method does not have any URL parameters
 | {attributes} | A comma-separated list of attribute names to return on the matching objects | 
 | {locale} | Specifies the language code of the culture to localize the representation of the resource in. This requires the appropriate language packs to be installed on the FIM/MIM Service. e.g en-US, de-de, ja-jp, es-es, it-it. |
 | {pageSize} | Optional. Specifies the number of results to return per page. The default is 100 |
+
+This API call also supports the advanced [[resource rendering options]] 
 #### Request Body
 This request type does not require a request body
 ## Response
