@@ -20,3 +20,123 @@ Augment the existing request and parameters with the additional parameters requi
 | {includeNullAttributes} | `true` `false` | Setting `includeNullAttributes=true` will return attributes that do not have a value. By default, attributes with null values are not returned in the response |
 | {resourceFormat} | `default` `fixed` | Setting `resourceFormat=fixed` will present the resource in a format that is consumable without knowing the schema in advance. Rather than displaying attribute/value pairs, the resource is rendered as attribute objects, that have separate name and value properties.
 | {arrayHandling} | `default` `all` | Setting `arrayHandling=all` forces all attribute values to be presented as arrays. By default, only attributes defined as multivalued in the FIM schema are presented as arrays.
+
+## Examples
+### valueFormat
+#### `valueFormat=default`
+The following shows a request with `valueFormat=default`. Numbers and Boolean values appear as their native JSON data type. The `valueFormat` parameter can be omitted when using the default setting as shown in the request examples below.
+#### Request
+```
+GET /v2/resources/64f62191-b255-443b-bbe4-491a66300725/?valueFormat=default
+GET /v2/resources/64f62191-b255-443b-bbe4-491a66300725/
+```
+#### Response
+```
+HTTP/1.1 200 OK
+```
+```javascript
+{
+    "ObjectType": "Person",
+    "ObjectID": "64f62191-b255-443b-bbe4-491a66300725",
+    "ObjectSID": "AQUAAAAAAAUVAAAAFYLkaG78nJrWb05iFacCAA==",
+    "CreatedTime": "2015-06-02T09:13:57.037",
+    "Creator": "fb89aefa-5ea1-47f1-8890-abe7797d6497",
+    "DomainConfiguration": "1aff46f4-5511-452d-bcbd-7f7b34b0fe14",
+    "Manager": "64f62191-b255-443b-bbe4-491a66300725",
+    "AccountName": "testuser",
+    "AccountDisabled": true,
+    "UnixUid": 554422,
+    "DisplayName": "Test User",
+    "Domain": "FIM-DEV1",
+    "Email": "test.user@lithnet.local",
+    "FirstName": "Test",
+    "JobTitle": "Test User",
+    "LastName": "User",
+    "MVObjectID": "{7612EEDA-551E-E511-8CDB-005056B50BB9}",
+    "jobTitles": [
+        "Test1",
+        "Test2"
+    ],
+}
+```
+
+#### `valueFormat=string`
+The following shows a request with `valueFormat=string`. Numbers and boolean values appear as strings
+#### Request
+```
+GET /v2/resources/64f62191-b255-443b-bbe4-491a66300725/?valueFormat=string
+```
+#### Response
+```
+HTTP/1.1 200 OK
+```
+```javascript
+{
+    "ObjectType": "Person",
+    "ObjectID": "64f62191-b255-443b-bbe4-491a66300725",
+    "ObjectSID": "AQUAAAAAAAUVAAAAFYLkaG78nJrWb05iFacCAA==",
+    "CreatedTime": "2015-06-02T09:13:57.037",
+    "Creator": "fb89aefa-5ea1-47f1-8890-abe7797d6497",
+    "DomainConfiguration": "1aff46f4-5511-452d-bcbd-7f7b34b0fe14",
+    "Manager": "64f62191-b255-443b-bbe4-491a66300725",
+    "AccountName": "testuser",
+    "AccountDisabled": "True",
+    "UnixUid": "554422",
+    "DisplayName": "Test User",
+    "Domain": "FIM-DEV1",
+    "Email": "test.user@lithnet.local",
+    "FirstName": "Test",
+    "JobTitle": "Test User",
+    "LastName": "User",
+    "MVObjectID": "{7612EEDA-551E-E511-8CDB-005056B50BB9}",
+    "jobTitles": [
+        "Test1",
+        "Test2"
+    ],
+}
+```
+### includeNullAttributes
+#### `includeNullAttributes=true`
+By default, the API will not return attributes that have a null value in the response body. Using this parameter allows you to request that all attributes are returned in the response
+#### Request
+```
+GET /v2/resources/64f62191-b255-443b-bbe4-491a66300725/?includeNullAttributes=true
+```
+#### Response
+```
+HTTP/1.1 200 OK
+```
+```javascript
+{
+    "ObjectType": "Person",
+    "ObjectID": "64f62191-b255-443b-bbe4-491a66300725",
+    "ObjectSID": "AQUAAAAAAAUVAAAAFYLkaG78nJrWb05iFacCAA==",
+    "CreatedTime": "2015-06-02T09:13:57.037",
+    "Creator": "fb89aefa-5ea1-47f1-8890-abe7797d6497",
+    "DomainConfiguration": "1aff46f4-5511-452d-bcbd-7f7b34b0fe14",
+    "Manager": "64f62191-b255-443b-bbe4-491a66300725",
+    "AccountName": "testuser",
+    "AccountDisabled": true,
+    "UnixUid": 554422,
+    "DisplayName": "Test User",
+    "Domain": "FIM-DEV1",
+    "Email": "test.user@lithnet.local",
+    "FirstName": "Test",
+    "JobTitle": "Test User",
+    "LastName": "User",
+    "MVObjectID": "{7612EEDA-551E-E511-8CDB-005056B50BB9}",
+    "jobTitles": [
+        "Test1",
+        "Test2"
+    ],
+    "AuthNWFRegistered": [ ],
+    "Location": null,
+    "Country": null,
+    "Office": null,
+    "TelephoneNumbers": [ ]
+}
+```
+
+
+
+
