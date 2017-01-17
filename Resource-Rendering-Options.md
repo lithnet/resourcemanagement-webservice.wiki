@@ -235,7 +235,76 @@ HTTP/1.1 200 OK
 	}]
 }
 ```
-
+### arrayHandling
+#### `arrayHandling=all`
+By default, the API will return multi-valued attributes as JSON arrays and single-valued attributes as a non-arrayed single element. The API can return all values as JSON arrays, buy setting the `arrayHandling` parameter to `all`.
+#### Request
+```
+GET /v2/resources/64f62191-b255-443b-bbe4-491a66300725/?arrayHandling=fixed
+```
+#### Response
+```
+HTTP/1.1 200 OK
+```
+```javascript
+{
+  "ObjectType": [
+    "Person"
+  ],
+  "ObjectID": [
+    "64f62191-b255-443b-bbe4-491a66300725"
+  ],
+  "ObjectSID": [
+    "AQUAAAAAAAUVAAAAFYLkaG78nJrWb05iFacCAA=="
+  ],
+  "CreatedTime": [
+    "2015-06-02T09:13:57.037"
+  ],
+  "Creator": [
+    "fb89aefa-5ea1-47f1-8890-abe7797d6497"
+  ],
+  "DomainConfiguration": [
+    "1aff46f4-5511-452d-bcbd-7f7b34b0fe14"
+  ],
+  "Manager": [
+    "64f62191-b255-443b-bbe4-491a66300725"
+  ],
+  "AccountName": [
+    "testuser"
+  ],
+  "AccountDisabled": [
+    true
+  ],
+  "UnixUid": [
+    554422
+  ],
+  "DisplayName": [
+    "Test User"
+  ],
+  "Domain": [
+    "FIM-DEV1"
+  ],
+  "Email": [
+    "test.user@lithnet.local"
+  ],
+  "FirstName": [
+    "Test"
+  ],
+  "JobTitle": [
+    "Test User"
+  ],
+  "LastName": [
+    "User"
+  ],
+  "MVObjectID": [
+    "{7612EEDA-551E-E511-8CDB-005056B50BB9}"
+  ],
+  "jobTitles": [
+    "Test1",
+    "Test2"
+  ]
+}
+```
 
 
 
