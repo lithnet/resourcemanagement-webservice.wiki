@@ -97,7 +97,7 @@ HTTP/1.1 200 OK
 ```
 ### includeNullAttributes
 #### `includeNullAttributes=true`
-By default, the API will not return attributes that have a null value in the response body. Using this parameter allows you to request that all attributes are returned in the response
+By default, the API will not return attributes that have a null value in the response body. Using this parameter allows you to request that all attributes are returned in the response. Single-valued attributes are shown as `null`, whereas multivalued attributes are presented as an empty array `[]`
 #### Request
 ```
 GET /v2/resources/64f62191-b255-443b-bbe4-491a66300725/?includeNullAttributes=true
@@ -136,6 +136,107 @@ HTTP/1.1 200 OK
     "TelephoneNumbers": [ ]
 }
 ```
+
+### resourceFormat
+#### `resourceFormat=fixed`
+By default, the API returns values in attribute/value pairs. However, this requires the consuming application to know the resource schema in advance. The `fixed` resource format presents the resource using a fixed representation, that is not dependent on the resource schema
+#### Request
+```
+GET /v2/resources/64f62191-b255-443b-bbe4-491a66300725/?resourceFormat=fixed
+```
+#### Response
+```
+HTTP/1.1 200 OK
+```
+```javascript
+
+{
+	"Resource": [{
+		"Name": "ObjectType",
+		"Values": [
+			"Person"
+		]
+	}, {
+		"Name": "ObjectID",
+		"Values": [
+			"64f62191-b255-443b-bbe4-491a66300725"
+		]
+	}, {
+		"Name": "ObjectSID",
+		"Values": [
+			"AQUAAAAAAAUVAAAAFYLkaG78nJrWb05iFacCAA=="
+		]
+	}, {
+		"Name": "AccountDisabled",
+		"Values": [
+			true
+		]
+	}, {
+		"Name": "CreatedTime",
+		"Values": [
+			"2016-05-03T13:44:07.947"
+		]
+	}, {
+		"Name": "UnixUid",
+		"Values": [
+			1403323
+		]
+	}, {
+		"Name": "Creator",
+		"Values": [
+			"fb89aefa-5ea1-47f1-8890-abe7797d6497"
+		]
+	}, {
+		"Name": "DomainConfiguration",
+		"Values": [
+			"1aff46f4-5511-452d-bcbd-7f7b34b0fe14"
+		]
+	}, {
+		"Name": "AccountName",
+		"Values": [
+			"testuser"
+		]
+	}, {
+		"Name": "DisplayName",
+		"Values": [
+			"Test User"
+		]
+	}, {
+		"Name": "Domain",
+		"Values": [
+			"FIM-DEV1"
+		]
+	}, {
+		"Name": "Email",
+		"Values": [
+			"test.user@lithnet.local"
+		]
+	}, {
+		"Name": "FirstName",
+		"Values": [
+			"Test"
+		]
+	}, {
+		"Name": "jobTitles",
+		"Values": [
+			"Test1",
+			"Test2"
+		]
+	}, {
+		"Name": "LastName",
+		"Values": [
+			"User"
+		]
+	}, {
+		"Name": "MVObjectID",
+		"Values": [
+			"{7612EEDA-551E-E511-8CDB-005056B50BB9}"
+		]
+	}]
+}
+```
+
+
 
 
 
