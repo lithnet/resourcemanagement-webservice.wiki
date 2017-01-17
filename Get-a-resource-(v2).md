@@ -63,7 +63,7 @@ HTTP/1.1 200 OK
     "jobTitles": [
         "Test1",
         "Test2"
-    ],
+    ]
 }
 ```
 ### Get the localized representation of a resource
