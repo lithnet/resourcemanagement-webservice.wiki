@@ -21,16 +21,26 @@ As this is a WCF web service, alternate configurations are possible, but outside
 1. Obtain the current installation package from [the releases page](https://github.com/lithnet/resourcemanagement-webservice/releases)
 2. Unzip the package to C:\inetpub\rmws, or another directory where you want to host the web service
 3. Create a new IIS web site pointing to the folder created in the step above. Configure the appropriate hostname, port, and certificate, and ensure the application pool account is set to ASP .NET v4.0 Classic
+
  [[images/CreateWebSite.png]]
+
 4. From the SSL settings option, configure the web site to require SSL
+
 [[images/RequireSSL.png]]
+
 5. Using the authentication feature, enable basic authentication and ASP.NET impersonation, and disable other authentication types
+
 [[images/Authentication.png]]
+
 6. Create a new security group in active directory.  This group will be used to allow users to access the web service
 7. Create a new Authorization Rule to allow only those users to access the API, and remove the default “All Users” rules
+
 [[images/Authorization.png]]
+
 8. Navigate back to the top-level web server node, and configure the ISAPI and CGI Restrictions feature to allow ASP.NET v4.0
+
 [[images/ISAPIRestrictions.png]]
+
 9. Update the assembly redirection information in the web.config file for the version of Microsoft.ResourceManagement dll you have installed on the server. 
 
 		 <runtime>
