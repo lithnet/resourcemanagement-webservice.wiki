@@ -6,7 +6,7 @@ Used to update a resource in the FIM Service using its object ID
 | --- | --- |
 | PUT | /v1/resources/{id} |
 | PUT | /v1/resources/{id}/?locale={locale} |
-| PATCH | /v2/resources/{id}/?locale={locale} |
+| PATCH | /v2/resources/{id}|
 | PATCH | /v2/resources/{id}/?locale={locale} |
 
 Note: The v2 API uses PATCH as the method for updating a resource, while v1 uses PUT
