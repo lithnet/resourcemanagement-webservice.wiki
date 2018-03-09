@@ -36,7 +36,7 @@ POST /v2/resources/
 ```json
 {
    "ObjectType": "Person",
-   "AccountName": "testuser"
+   "AccountName": "testuser",
    "DisplayName": "Test User"
 }
 ```
@@ -65,7 +65,7 @@ Prefer: return=minimal
 ```json
 {
    "ObjectType": "Person",
-   "AccountName": "testuser"
+   "AccountName": "testuser",
    "DisplayName": "Test User"
 }
 ```
