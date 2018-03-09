@@ -237,10 +237,10 @@ HTTP/1.1 200 OK
 ```
 ### arrayHandling
 #### `arrayHandling=all`
-By default, the API will return multi-valued attributes as JSON arrays and single-valued attributes as a non-arrayed single element. The API can return all values as JSON arrays, buy setting the `arrayHandling` parameter to `all`.
+By default, the API will return multi-valued attributes as JSON arrays and single-valued attributes as a non-arrayed single element. The API can return all values as JSON arrays, by setting the `arrayHandling` parameter to `all`.
 #### Request
 ```
-GET /v2/resources/64f62191-b255-443b-bbe4-491a66300725/?arrayHandling=fixed
+GET /v2/resources/64f62191-b255-443b-bbe4-491a66300725/?arrayHandling=all
 ```
 #### Response
 ```
