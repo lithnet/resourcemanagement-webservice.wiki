@@ -19,6 +19,7 @@ The body of the response may return an ExceptionDetail object that contains deta
 | 200 | The operation completed successfully |
 | 201 | The resource was created successfully |
 | 202 | The operation completed, but is pending authorization |
+| 204 | The operation completed successfully, and there is no content returned |
 | 400 | The request was malformed or incomplete |
 | 403 | The user was not authorized to perform the operation |
 | 404 | The specified resource could not be found |
