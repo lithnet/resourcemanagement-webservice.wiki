@@ -13,7 +13,7 @@ As this is a WCF web service, alternate configurations are possible, but outside
  * ISAPI Extensions
  * ISAPI Filters
  * Basic Authentication
- * .NET Framework 4.5
+ * .NET Framework 4.6.1
  * A valid SSL certificate for your API
 * If you are installing the module on a server other than a FIM Service server, then you will need to copy Microsoft.ResourceManagement.dll from the FIM Service server, and [register it in the GAC](https://msdn.microsoft.com/en-us/library/dkkx7f79(v=vs.110).aspx)
 
